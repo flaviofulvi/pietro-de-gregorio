@@ -143,7 +143,7 @@
   /* ---------- 10. Contatti ---------- */
   var c = DATI.contatti;
   var voci = [
-    { etichetta: "WhatsApp", valore: c.whatsappLeggibile, href: linkWhatsapp() },
+    { etichetta: "WhatsApp", valore: c.whatsappLeggibile, href: linkWhatsapp(), nota: c.notaWhatsapp },
     { etichetta: "Instagram", valore: "@" + DATI.trainer.instagram, href: "https://www.instagram.com/" + DATI.trainer.instagram + "/" },
     // Finché manca il link, al posto di "Canale YouTube" si vede il segnaposto
     { etichetta: "YouTube", valore: haSegnaposto(DATI.trainer.youtube) ? DATI.trainer.youtube : "Canale YouTube", href: DATI.trainer.youtube },
@@ -158,6 +158,7 @@
     var contenuto = linkValido
       ? '<a href="' + proteggi(v.href) + '" target="_blank" rel="noopener">' + formatta(v.valore) + "</a>"
       : formatta(v.valore);
+    if (v.nota) contenuto += ' <span class="contatti__nota">' + formatta(v.nota) + "</span>";
     return '<li><span class="contatti__etichetta">' + formatta(v.etichetta) + "</span>" +
       '<span class="contatti__valore">' + contenuto + "</span></li>";
   }).join(""));

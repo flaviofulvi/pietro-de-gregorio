@@ -39,6 +39,9 @@ const DATI = {
     // ATTENZIONE: ora è il numero di test dello sviluppatore.
     whatsapp: "393891848317",
     whatsappLeggibile: "+39 389 184 8317",
+    // Nota mostrata accanto al numero nei contatti. Lasciare "" quando
+    // si mette il numero vero di Pietro.
+    notaWhatsapp: "numero di Flavio (sviluppatore), solo per test",
     // Messaggio già scritto quando si apre WhatsApp. Usa la parola
     // RESET, la stessa che Pietro chiede di scrivere in DM su Instagram.
     messaggioWhatsapp: "Ciao Pietro! RESET. Vorrei prenotare una consulenza.",

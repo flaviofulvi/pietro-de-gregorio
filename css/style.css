@@ -453,6 +453,7 @@ ul, ol { padding: 0; list-style: none; }
 }
 .contatti__etichetta { flex: 0 0 6.5rem; font-size: .78rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--accento-2); }
 .contatti__valore { flex: 1 1 9rem; min-width: 0; }
+.contatti__nota { margin-left: .5rem; font-size: .8rem; color: var(--testo-tenue); }
 /* Area di tocco più alta (44px) senza cambiare l'impaginazione:
    il padding allarga la zona cliccabile, il margine negativo la
    "restituisce" alla riga. */
